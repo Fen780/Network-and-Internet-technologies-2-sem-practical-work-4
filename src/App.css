@@ -1,0 +1,48 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: lightgray; /* Светло-серая шапка */
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px;
+  border: 1px solid gray;
+}
+
+td {
+  background-color: white;
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.hide {
+  display: none;
+}
+
+.show {
+  display: table-row;
+}
+/*-------------*/
+span.non-active,
+span.active {
+  padding: 5px 10px;
+}
+
+.non-active:hover {
+  font-weight: bold;
+  color: red;
+}
+
+.active {
+  font-weight: bold;
+  color: rgb(0, 26, 255);
+}
+
+.pagination {
+  margin-top: 10px;
+  text-align: center;
+}
